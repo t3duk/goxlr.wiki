@@ -54,8 +54,6 @@ ping()
 
 Description will go here.
 
-```js
-
 ## Daemon Commands
 
 Coming Soon.
