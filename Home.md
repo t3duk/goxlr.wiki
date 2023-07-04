@@ -39,3 +39,27 @@ Now, all functions must be ran asynchronously, so you will need to use the `awai
     // Code here
 })();
 ```
+
+## General Commands
+
+```js
+getStatus()
+```
+
+Description will go here.
+
+```js
+ping()
+```
+
+Description will go here.
+
+```js
+
+## Daemon Commands
+
+Coming Soon.
+
+## GoXLR Commands
+
+Coming Soon.
