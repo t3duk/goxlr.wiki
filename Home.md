@@ -23,7 +23,7 @@ To install GoXLR JS, simply run `npm i goxlr@latest` in your project directory.
 To use all features of GoXLR JS, you will need to initate each class. This is done by using the following code:
 
 ```js
-const { GeneralCommands, DaemonCommands, GoxlrCommands } = require("./goxlr");
+const { GeneralCommands, DaemonCommands, GoxlrCommands } = require("goxlr");
 
 const generalCommands = new GeneralCommands();
 const daemonCommands = new DaemonCommands();
