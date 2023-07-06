@@ -41,6 +41,17 @@ All functions should be ran asynchronously. Top Level Async Functions isn't supp
 })();
 ```
 
+### Example
+
+```js
+const { goxlr } = require("./goxlr");
+const goxlrInstance = new goxlr();
+
+(async () => {
+    goxlrInstance.setVolume("Mic", 100)
+})();
+```
+
 ## General Commands
 
 ```js
