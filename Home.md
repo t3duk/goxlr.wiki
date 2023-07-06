@@ -47,7 +47,20 @@ const goxlrInstance = new goxlr();
 
 Since `v1.2.1` an event queue system has been in place. When running a command, a singular response will be returned. We are working on how we could send through any patches as well.
 
-**Notice:**
+> **Note**
+> The API uses an ID system so the correct function gets the correct info back. In the circumstances a function does not get a response there is a 10 second timeout.
+
+```js
+const { goxlr } = require("./goxlr");
+
+const goxlrInstance = new goxlr("127.0.0.1", 14564);
+
+(async () => {
+  const data = await goxlrInstance.loadProfile("default", true);
+  console.log(data);
+  await goxlrInstance.close();
+})();
+```
 
 ## Asynchronous Code
 
