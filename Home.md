@@ -16,6 +16,14 @@ const goxlrInstance = new goxlr('127.0.0.1', 14564);
 
 *Providing an IP and port is not required and therefore optional. Just note, without providing parameters it will use the default `127.0.0.1` and `14564`.*
 
+### Managing Connections
+
+A popular request prior to `v1.2.0` was to be able to not have to open a connection then close it on each function. Now, developers can control the connections. A connection will stay open from the time a function is ran till a developer uses the following code:
+
+```js
+close();
+```
+
 ## Support
 
 If you need any help, join the [Discord Server](https://discord.gg/sRUAVXKeyk) and give me a ping @t3d.uk. I'll be happy to help. If you find a bug, please open an issue on the [GitHub Issues](https://github.com/teddybrine/goxlr-js/issues) page.
@@ -48,7 +56,8 @@ const { goxlr } = require("./goxlr");
 const goxlrInstance = new goxlr();
 
 (async () => {
-    goxlrInstance.setVolume("Mic", 100)
+    await goxlrInstance.setVolume("Mic", 100)
+    await goxlrInstance.close();
 })();
 ```
 
