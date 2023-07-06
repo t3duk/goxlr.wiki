@@ -1,6 +1,6 @@
-# GoXLR JS
+# GOXLR JS
 
-Welcome to the documentation for GoXLR JS. This is a simple javascript wrapper whoch uses the GoXLR Utility API running on your local machine.
+Welcome to the documentation for GOXLR JS. This is a simple JavaScript wrapper which uses the GoXLR Utility API running on your local machine.
 
 ## Privacy
 
@@ -8,7 +8,13 @@ It would be against the law for us to collect any data from you, and we don't wa
 
 ## Standards
 
-GoXLR JS currently uses `127.0.0.1:14564` to find the GoXLR API. This is the default port for the GoXLR API, and is unlikely to change. If it does, this will be updated. If you have changed it yourself, somehow, or would like to use a different IP you will need to wait while we implement this feature.
+As of `v1.2.0` you can customize the IP address and port of the GoXLR Utility Instance. To do this, when initialising your instance, use this code:
+
+```js
+const goxlrInstance = new goxlr('127.0.0.1', 14564);
+```
+
+*Providing an IP and port is not required and therefore optional. Just note, without providing parameters it will use the default `127.0.0.1` and `14564`.*
 
 ## Support
 
@@ -20,23 +26,18 @@ To install GoXLR JS, simply run `npm i goxlr@latest` in your project directory.
 
 ## Initialization
 
-To use all features of GoXLR JS, you will need to initate each class. This is done by using the following code:
+To use all features of GoXLR JS, you will need to imitate a GoXLR Instance. This is done by using the following code:
 
 ```js
-const { GeneralCommands, DaemonCommands, GoxlrCommands } = require("goxlr");
-
-const generalCommands = new GeneralCommands();
-const daemonCommands = new DaemonCommands();
-const goxlrCommands = new GoxlrCommands();
+const { goxlr } = require("./goxlr");
+const goxlrInstance = new goxlr();
 ```
 
-In most cases, you won't need daemonCommands in whatever project your doing, but if you do they are here.
-
-Now, all functions must be ran asynchronously, so you will need to use the `await` keyword. But, JavaScript doesn't allow `async/await` in the top level of non modules. Therefore, to get around this, if you are just trying to run code when the program is ran, you can use the following code:
+All functions should be ran asynchronously. Top Level Async Functions isn't supported in NodeJS unless a module.
 
 ```js
 (async () => {
-    // Code here
+    // Function Code here
 })();
 ```
 
@@ -46,18 +47,10 @@ Now, all functions must be ran asynchronously, so you will need to use the `awai
 getStatus()
 ```
 
-Description will go here.
+This command, will eventually, return the GoXLR status. **I'm still working on it.**
 
 ```js
 ping()
 ```
 
-Description will go here.
-
-## Daemon Commands
-
-Coming Soon.
-
-## GoXLR Commands
-
-Coming Soon.
+This command, will eventually, return the GoXLR ping. **I'm still working on it.**
