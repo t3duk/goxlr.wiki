@@ -43,6 +43,12 @@ const { goxlr } = require("./goxlr");
 const goxlrInstance = new goxlr();
 ```
 
+## Event Queue
+
+Since `v1.2.1` an event queue system has been in place. When running a command, a singular response will be returned. We are working on how we could send through any patches as well.
+
+**Notice:**
+
 ## Asynchronous Code
 
 All functions should be ran asynchronously. Top Level Async Functions isn't supported in NodeJS unless a module.
@@ -64,17 +70,3 @@ const goxlrInstance = new goxlr();
     await goxlrInstance.close();
 })();
 ```
-
-## General Commands
-
-```js
-getStatus()
-```
-
-This command, will eventually, return the GoXLR status. **I'm still working on it.**
-
-```js
-ping()
-```
-
-This command, will eventually, return the GoXLR ping. **I'm still working on it.**
