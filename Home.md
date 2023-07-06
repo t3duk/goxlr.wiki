@@ -8,6 +8,8 @@ It would be against the law for us to collect any data from you, and we don't wa
 
 ## Standards
 
+### Custom Connection Information
+
 As of `v1.2.0` you can customize the IP address and port of the GoXLR Utility Instance. To do this, when initialising your instance, use this code:
 
 ```js
@@ -41,6 +43,8 @@ const { goxlr } = require("./goxlr");
 const goxlrInstance = new goxlr();
 ```
 
+## Asynchronous Code
+
 All functions should be ran asynchronously. Top Level Async Functions isn't supported in NodeJS unless a module.
 
 ```js
@@ -49,7 +53,7 @@ All functions should be ran asynchronously. Top Level Async Functions isn't supp
 })();
 ```
 
-### Example
+## Example
 
 ```js
 const { goxlr } = require("./goxlr");
