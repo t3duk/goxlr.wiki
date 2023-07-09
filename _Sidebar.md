@@ -11,7 +11,7 @@ npm i goxlr@latest
 # Boilerplate Code
 
 ```js
-const { goxlr } = require("./goxlr");
+const { goxlr } = require("goxlr");
 
 const goxlrInstance = new goxlr("127.0.0.1", 14564);
 
