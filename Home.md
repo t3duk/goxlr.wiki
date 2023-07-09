@@ -39,7 +39,7 @@ To install GoXLR JS, simply run `npm i goxlr@latest` in your project directory.
 To use all features of GoXLR JS, you will need to imitate a GoXLR Instance. This is done by using the following code:
 
 ```js
-const { goxlr } = require("./goxlr");
+const { goxlr } = require("goxlr");
 const goxlrInstance = new goxlr();
 ```
 
@@ -51,7 +51,7 @@ Since `v1.2.1` an event queue system has been in place. When running a command, 
 > The API uses an ID system so the correct function gets the correct info back. In the circumstances a function does not get a response there is a 10 second timeout.
 
 ```js
-const { goxlr } = require("./goxlr");
+const { goxlr } = require("goxlr");
 
 const goxlrInstance = new goxlr("127.0.0.1", 14564);
 
@@ -75,7 +75,7 @@ All functions should be ran asynchronously. Top Level Async Functions isn't supp
 ## Example
 
 ```js
-const { goxlr } = require("./goxlr");
+const { goxlr } = require("goxlr");
 const goxlrInstance = new goxlr();
 
 (async () => {
