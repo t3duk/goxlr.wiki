@@ -12,17 +12,22 @@ It would be against the law for us to collect any data from you, and we don't wa
 
 As of `v1.2.0` you can customize the IP address and port of the GoXLR Utility Instance. To do this, when initialising your instance, use this code:
 
+As of `v1.3.0` you can use custom serial numbers, so if you have more then one device connected you can directly connect.
+
 ```js
-const goxlrInstance = new goxlr('127.0.0.1', 14564);
+const goxlrInstance = new goxlr('127.0.0.1', 14564, "XXXXXXXXX");
 ```
 
-*Providing an IP and port is not required and therefore optional. Just note, without providing parameters it will use the default `127.0.0.1` and `14564`.*
+*Providing an IP and port is not required and therefore optional. Just note, without providing parameters it will use the default `127.0.0.1` and `14564`. To not opt into a certain argument, used `undefined` and it will use the default value.`
 
 ### Managing Connections
 
 A popular request prior to `v1.2.0` was to be able to not have to open a connection then close it on each function. Now, developers can control the connections. A connection will stay open from the time a function is ran till a developer uses the following code:
 
+As of `v1.3.0` you can also mange opening connections.
+
 ```js
+connect();
 close();
 ```
 
